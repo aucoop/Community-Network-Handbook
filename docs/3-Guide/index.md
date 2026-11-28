@@ -42,7 +42,7 @@ flowchart TD
     Auth --> Security["<a href='Security/'>Security</a><br>Always do this!"]
 
     Security --> Services{Want to host<br>local services?}
-    Services -->|Yes| LocalSvc["<a href='Nextcloud/'>Nextcloud</a><br><a href='Proxmox/'>Proxmox</a>"]
+    Services -->|Yes| LocalSvc["<a href='Nextcloud/'>Nextcloud</a><br><a href='Jellyfin/'>Jellyfin</a><br><a href='Proxmox/'>Proxmox</a>"]
     Services -->|No| Done
 
     LocalSvc --> Scale{Running out<br>of resources?}
@@ -79,6 +79,7 @@ flowchart TD
 | [IP Addressing](IP-Addressing/index.md) | Subnet planning and IP assignment |
 | [Wireless Mesh](Wireless-Mesh/index.md) | Wireless mesh backhaul |
 | [Nextcloud](Nextcloud/index.md) | File sharing and collaboration |
+| [Jellyfin](Jellyfin/index.md) | Local media playback, subtitles and requests |
 | [OpenWISP](OpenWISP/index.md) | Centralized router management |
 | [Power & UPS](Power-and-UPS/index.md) | Uninterruptible power and solar |
 | [Proxmox](Proxmox/index.md) | Server virtualization |

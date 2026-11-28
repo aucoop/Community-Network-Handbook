@@ -14,6 +14,17 @@ What's worth running depends on what your community needs, but a few services co
 - **LibreSpeed** — a local speed test, so you can measure the network's *internal* performance honestly instead of guessing.
 - **Local AI** — a small language model running on your own hardware for offline translation, tutoring, or assistance, with no data leaving the network.
 
+## Run a media library on the local network
+
+The community center has started recording workshops. A volunteer brings a copy to each screening, but the copy on each laptop is soon out of date. On a busy evening, streaming the same training video over the internet also slows the connection for everyone else. The organizers want to open a catalog on the room's television and add captions so more neighbors can follow along.
+
+You give the center a Jellyfin library on its existing Proxmox server. One Debian container holds the service, with a separate volume for the recordings and other media the center can share. People watch from their TVs or browsers over the local network. Catalog updates and subtitle searches can use the internet when it is available, while a video already in the library can play over the LAN.
+
+As the catalog grows, you add a request page so people can ask for a title from their phones. The volunteers can review requests and use automated tools to import matching files, organize the library and find missing subtitles. You start with the disk already in the server and keep a separate copy of recordings that would be difficult to replace.
+
+!!! tip "Guide reference"
+    Set up the local library with [Jellyfin](../../3-Guide/Jellyfin/index.md), then add [media imports and subtitles](../../3-Guide/Jellyfin/Automation.md) or a [Seerr request portal](../../3-Guide/Jellyfin/Seerr.md).
+
 ## How to decide what to run
 
 The temptation is to install all of it on day one. Resist that. Every service you run is something you have to maintain, back up, and explain to the next volunteer — and every one consumes RAM, CPU, and disk on hardware that isn't infinite. The better approach is demand-driven:

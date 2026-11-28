@@ -111,6 +111,10 @@ nav:
       - Iteration 2 — DHCP-based Mesh: 3-Guide/Wireless-Mesh/2-DHCP-Mesh/index.md
     - Nextcloud:
       - 3-Guide/Nextcloud/index.md
+    - Jellyfin:
+      - 3-Guide/Jellyfin/index.md
+      - Media Automation: 3-Guide/Jellyfin/Automation.md
+      - Seerr Requests: 3-Guide/Jellyfin/Seerr.md
     - OpenWISP:
       - 3-Guide/OpenWISP/index.md
     - Power and UPS:
